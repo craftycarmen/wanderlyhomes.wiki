@@ -9,10 +9,15 @@
 
 ### View Spot Details
 * On the spot's detail page, the following information is present:
-  * Heading <spot name>
-  * Location: <city>, <state>, <country>
-  * Images (1 large image and 4 small images)
-  * Text: Hosted by <first name>, <last name>, Paragraph: <description>, and the callout information box on the right, below the images.
+  * Heading: Spot Name
+  * Location: City, State, Country
+  * Images:
+     * 1 large image
+     * 4 small images
+  * Text:
+     * Hosted by firstName lastName
+     * Paragraph: Description
+     * Callout information box on the right, below the images
 * The callout information box on the right of the spot's detail page states the price for the spot followed by the label "night", and has a "Reserve" button.
 * When the "Reserve" button on the spot's detail page is clicked, it opens an alert with the text "Feature coming soon".
 
